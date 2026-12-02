@@ -1,17 +1,7 @@
-# flutter_application_1
+# cineflutter
 
-A new Flutter project.
+Projeto desenvolvido pela estudante Ana Luisa Homenhiuk com orientação do professor Vinicius Bortolini (SIAPE 1279203) 
 
-## Getting Started
+## Sobre o projeto: 
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+O projeto consiste em um site para entusiastas do cinema, onde o usuário responde questões para criar um perfil de interesse e, com base nele, 2 filmes são recomendados semanalmente.
